@@ -4,6 +4,8 @@ AgriShield brings climate alerts, crop advice and relief payments into one dashb
 
 ## Skills demonstrated
 
+[![React](https://img.shields.io/static/v1?label=&message=React&color=ddf4ff&style=flat)](https://github.com/topics/react) [![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=ddf4ff&style=flat)](https://github.com/topics/javascript) [![Base44](https://img.shields.io/static/v1?label=&message=Base44&color=ddf4ff&style=flat)](https://github.com/topics/base44) [![Agriculture](https://img.shields.io/static/v1?label=&message=Agriculture&color=ddf4ff&style=flat)](https://github.com/topics/agriculture) [![Climate monitoring](https://img.shields.io/static/v1?label=&message=Climate%20monitoring&color=ddf4ff&style=flat)](https://github.com/topics/climate-monitoring) [![Speech recognition](https://img.shields.io/static/v1?label=&message=Speech%20recognition&color=ddf4ff&style=flat)](https://github.com/topics/speech-recognition)
+
 React component design, JSON data modeling, multilingual interfaces and browser speech APIs.
 
 ## Explore the source
